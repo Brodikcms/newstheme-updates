@@ -1,12 +1,12 @@
 {
     "name": "NewsTheme",
     "slug": "newstheme",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "requires": "6.4",
     "tested": "7.2",
     "requires_php": "8.1",
     "last_updated": "2026-12-19",
     "details_url": "https://brodikcms.github.io/newstheme-updates/newstheme/",
-    "download_url": "https://brodikcms.github.io/newstheme-updates/newstheme/releases/newstheme-1.0.1.zip",
-    "changelog": "<h4>1.0.1 <small>(2026-12-19)</small></h4><h5>Diubah</h5><ul><li>Judul halaman kategori, tag, dan penulis tidak lagi diawali &quot;Category:&quot; / &quot;Tag:&quot;.</li><li>Headline utama di beranda lebih ramping di layar desktop.</li><li>Diuji kompatibel dengan WordPress 7.2.</li></ul>"
+    "download_url": "https://brodikcms.github.io/newstheme-updates/newstheme/releases/newstheme-1.0.2.zip",
+    "changelog": "<h4>1.0.2 <small>(2026-12-19)</small></h4><h5>Diperbaiki</h5><ul><li>Notifikasi update tema kini tetap muncul walaupun server tidak bisa menghubungi api.wordpress.org (timeout atau diblokir hosting).</li></ul>"
 }
