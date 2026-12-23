@@ -1,12 +1,12 @@
 {
     "name": "Brodik WP",
     "slug": "brodik-wp",
-    "version": "2.4.1",
+    "version": "2.5.0",
     "requires": "6.4",
     "tested": "7.2",
     "requires_php": "8.1",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "details_url": "https://brodikcms.github.io/newstheme-updates/brodik-wp/",
-    "download_url": "https://brodikcms.github.io/newstheme-updates/brodik-wp/releases/brodik-wp-2.4.1.zip",
-    "changelog": "<h4>2.4.1 <small>(2026-12-22)</small></h4><h5>Ditambahkan</h5><ul><li>Sidebar yang belum diisi widget otomatis menampilkan berita dari kategori terbanyak, tanpa mengulang berita di halaman yang sama. Setiap iklan sidebar yang aktif menggantikan satu kotak.</li></ul>"
+    "download_url": "https://brodikcms.github.io/newstheme-updates/brodik-wp/releases/brodik-wp-2.5.0.zip",
+    "changelog": "<h4>2.5.0 <small>(2026-12-22)</small></h4><h5>Ditambahkan</h5><ul><li>Foto utama artikel dibuat 1200x675 (16:9) sesuai anjuran Google Discover, juga untuk Open Graph dan schema Yoast SEO. Berlaku untuk foto yang diunggah setelah pembaruan ini.</li><li>Peringatan di kotak Gambar Unggulan (editor klasik) bila lebar foto di bawah 1200px.</li></ul><h5>Diubah</h5><ul><li>Kolom komentar di artikel dimatikan. Nyalakan lagi di Sesuaikan → Brodik WP → Artikel.</li><li>Gaya beranda Koran tidak lagi memakai huruf serif.</li></ul>"
 }
